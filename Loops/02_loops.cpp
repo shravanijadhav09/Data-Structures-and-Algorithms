@@ -17,7 +17,7 @@ int main() {
        
 //   }
    
-   //using factor count check number is prime or not
+//using factor count check number is prime or not
 //   if(n <=1){
 //       cout << "Not a prime nor composite number" << endl;
 //   }
