@@ -10,9 +10,7 @@ public :
         this->val = val;
         
     }
-    // Node (Node* add){
-    //     this->next = add;
-    // }
+   
 
 };
 int main(){
