@@ -8,11 +8,22 @@ public :
 
     Node(int val ){
         this->val = val;
-        
+        this->next = NULL;
     }
-   
 
 };
+//using function
+void printlist(Node* head){
+
+    Node* temp = head;
+      
+    while(temp != NULL){
+         cout << temp->val << endl;
+         temp= temp->next;
+    }
+
+};
+
 int main(){
    
     //Head...
@@ -22,6 +33,7 @@ int main(){
     Node* d = new Node(8);
     Node*e = new Node(2);
 
+
     //Attaching nodes...
    
     a->next= b;
@@ -29,14 +41,22 @@ int main(){
     c->next = d;
     e->next = NULL;
 
+    printlist(a);
 
-    //Display all node values using only a node
-    cout << a->next->next->val<< endl;
-    cout << a->next->next->next->val << endl;
-    cout << a->next->next->next->next->val << endl;
+    // //Display all node values using only a node
+    // cout << a->next->next->val<< endl;
+    // cout << a->next->next->next->val << endl;
+    // cout << a->next->next->next->next->val << endl;
      
 
+    //Traversal of linked list.
+    // Node* temp = a;
 
+    // while(temp!=NULL){
+    //  cout << temp->val << endl;
+    //  temp = temp->next;
+    // }
+   
 
     return 0;
 }
