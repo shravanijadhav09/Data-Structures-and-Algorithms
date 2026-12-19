@@ -7,21 +7,18 @@
 //         next = nullptr;
 //     }
 // }; */
-
 // class Solution {
 //   public:
 //     Node* rotate(Node* head, int k) {
-//         // code here
+//// code here
 //         int len = 0;
 //               Node* temp = head;
-
 //               while(temp != NULL){
 //                   temp = temp -> next;
 //                   len++;
 //               }
 
 //               if(head == NULL) return NULL;
-
 //               if(head-> next == NULL) return head;
 
 //               k = k % len;
